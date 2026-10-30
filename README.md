@@ -19,7 +19,7 @@ I'm especially interested in **web development, software engineering, Apple plat
 
 ## Featured Projects
 
-### [Haze](https://github.com/ibaifarina/Haze)
+### [SmoothCursor](https://github.com/ibaifarina/SmoothCursor)
 
 Native macOS screen recorder for polished demos, cinematic zooms and smooth cursor motion.
 
